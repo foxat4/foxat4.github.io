@@ -2,29 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://foxat4.github.io/posts/2026review/</loc>
+    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://foxat4.github.io/categories/</loc>
+    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://foxat4.github.io/posts/</loc>
+    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://foxat4.github.io/categories/%E5%B9%B4%E7%BB%88%E5%9B%9E%E9%A1%BE/</loc>
+    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://foxat4.github.io/</loc>
+    <lastmod>2026-12-05T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://foxat4.github.io/about/</loc>
     <lastmod>2026-09-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://foxat4.github.io/</loc>
-    <lastmod>2026-09-20T00:00:00+00:00</lastmod>
+    <loc>https://foxat4.github.io/posts/2026jan/my-new-article/</loc>
+    <lastmod>2026-01-29T22:24:25-05:00</lastmod>
   </url><url>
-    <loc>https://foxat4.github.io/posts/</loc>
+    <loc>https://foxat4.github.io/tags/</loc>
+    <lastmod>2026-01-29T22:24:25-05:00</lastmod>
+  </url><url>
+    <loc>https://foxat4.github.io/tags/%E6%97%A5%E5%B8%B8/</loc>
+    <lastmod>2026-01-29T22:24:25-05:00</lastmod>
+  </url><url>
+    <loc>https://foxat4.github.io/categories/%E6%9C%88%E5%BA%A6/</loc>
     <lastmod>2026-01-29T22:24:25-05:00</lastmod>
   </url><url>
     <loc>https://foxat4.github.io/posts/2025-%E5%9B%9E%E9%A1%BE/</loc>
     <lastmod>2025-12-18T10:34:50-05:00</lastmod>
-  </url><url>
-    <loc>https://foxat4.github.io/categories/</loc>
-    <lastmod>2025-12-18T10:34:50-05:00</lastmod>
-  </url><url>
-    <loc>https://foxat4.github.io/categories/%E5%B9%B4%E7%BB%88%E5%9B%9E%E9%A1%BE/</loc>
-    <lastmod>2025-12-18T10:34:50-05:00</lastmod>
-  </url><url>
-    <loc>https://foxat4.github.io/tags/</loc>
-    <lastmod>2025-09-10T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://foxat4.github.io/tags/%E6%97%A5%E5%B8%B8/</loc>
-    <lastmod>2025-09-10T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://foxat4.github.io/posts/duskbird/</loc>
     <lastmod>2025-09-10T00:00:00+00:00</lastmod>
