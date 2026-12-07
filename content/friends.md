@@ -2,12 +2,6 @@
 title: 友链
 slug: "friends"
 layout: "page"
-
-menu:
-  main:
-      name: 友链
-      url: /friends/
-      weight: -70
 ---
 ！
 
