@@ -8,7 +8,7 @@ categories = [
 tags = [
     "日常"
 ]
-cover = "/images/summer2025.jpg"
+cover = ""
 draft = false
 +++
 

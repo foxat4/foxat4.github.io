@@ -8,7 +8,7 @@ categories = [
 tags = [
     "路上"
 ]
-cover = "tokyo.jpeg"
+cover = ""
 draft = false
 +++
 

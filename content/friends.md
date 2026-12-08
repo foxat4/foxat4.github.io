@@ -2,9 +2,9 @@
 title: 友链
 slug: "friends"
 layout: "page"
+date: "2026-12-08"
 ---
-！
+🫶欢迎交换友链！我会尽可能在旁边写一句对这个博客的描述。
 
-代码尚在摸索中……
-
-独居日记：https://shioriblog.org/
+[独居日记](https://shioriblog.org/)
+日记、随笔，和朋友的有趣对话。许多美丽的好吃食物。
