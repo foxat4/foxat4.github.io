@@ -1,6 +1,6 @@
 baseurl: https://foxat4.github.io/
 languageCode: en-us
-theme: blank-magazine
+theme: hugo-theme-kami
 title: 青群山丘
 copyright: O
 
@@ -16,8 +16,9 @@ pagination:
   pagerSize: 9
 
 params:
-  author: O
-  authorBio: 写写画画。不定期更新写作上的小小实验，定番是年终回顾
+  author: 
+    name: 青群山丘
+  authorBio: 
   slogan: 
   email: 
   mainSections:

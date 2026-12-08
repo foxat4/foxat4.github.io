@@ -1,5 +1,5 @@
 +++
-title = '2026｜響'
+title = '年终回顾｜響'
 date = '2026-12-07T17:08:25'
 description = "寻找诗的峡谷。"
 categories = [
