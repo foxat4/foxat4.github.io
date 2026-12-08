@@ -1,8 +1,7 @@
 baseurl: https://foxat4.github.io/
-languageCode: en-us
+languageCode: zh-cn
 theme: hugo-theme-kami
 title: 青群山丘
-copyright: O
 
 # Theme i18n support
 # Available values: ar, bn, ca, de, el, en, es, fr, hu, id, it, ja, ko, nl, pt-br, th, uk, zh-cn, zh-hk, zh-tw
@@ -17,9 +16,7 @@ pagination:
 
 params:
   author: 
-    name: 青群山丘
-  authorBio: 
-  slogan: 
+    name: O
   email: 
   mainSections:
     - posts
